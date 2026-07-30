@@ -6,6 +6,16 @@ from pydantic import BaseModel
 
 # this makes sure that the the ChatRequest is a string before proceeding
 app = FastAPI()
+
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],     # dev only: any page can call this backend
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 class ChatRequest(BaseModel):
     message: str
 
