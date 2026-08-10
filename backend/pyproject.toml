@@ -7,7 +7,10 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.141.1",
     "openai>=2.50.0",
+    "pgvector>=0.5.0",
+    "psycopg[binary]>=3.3.4",
     "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.6.1",
 ]
 
 [project.scripts]
